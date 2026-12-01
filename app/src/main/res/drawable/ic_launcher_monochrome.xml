@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Top video track bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,34h18c1.7,0 3,1.3 3,3v7c0,1.7 -1.3,3 -3,3H31c-1.7,0 -3,-1.3 -3,-3v-7c0,-1.7 1.3,-3 3,-3z" />
+    <!-- Right top track bar + play badge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,34h18c1.7,0 3,1.3 3,3v7c0,1.7 -1.3,3 -3,3H59c-1.7,0 -3,-1.3 -3,-3v-7c0,-1.7 1.3,-3 3,-3z" />
+    <!-- Middle playhead triangle + timeline track -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,51h15c1.1,0 2,0.9 2,2v8c0,1.1 -0.9,2 -2,2H31c-1.1,0 -2,-0.9 -2,-2v-8c0,-1.1 0.9,-2 2,-2z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M61,50l17,7l-17,7z" />
+    <!-- Bottom audio track bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,67h40c1.7,0 3,1.3 3,3v5c0,1.7 -1.3,3 -3,3H34c-1.7,0 -3,-1.3 -3,-3v-5c0,-1.7 1.3,-3 3,-3z" />
+    <!-- Vertical cut blade / playhead line -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52.5,28h3v52h-3z" />
+</vector>

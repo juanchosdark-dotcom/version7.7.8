@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- Respaldar proyectos guardados, presets y medios importados -->
+    <include domain="file" path="." />
+    <!-- Excluir directorios temporales si existen bajo filesDir -->
+    <exclude domain="file" path="proxies" />
+    <exclude domain="file" path="temp_media" />
+    <exclude domain="file" path="thumbnails" />
+    <exclude domain="file" path="waveforms" />
+    <exclude domain="file" path="export_staging" />
+</full-backup-content>

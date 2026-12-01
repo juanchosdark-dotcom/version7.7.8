@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="file" path="." />
+        <exclude domain="file" path="proxies" />
+        <exclude domain="file" path="temp_media" />
+        <exclude domain="file" path="thumbnails" />
+        <exclude domain="file" path="waveforms" />
+        <exclude domain="file" path="export_staging" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="." />
+        <exclude domain="file" path="proxies" />
+        <exclude domain="file" path="temp_media" />
+        <exclude domain="file" path="thumbnails" />
+        <exclude domain="file" path="waveforms" />
+        <exclude domain="file" path="export_staging" />
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,13 @@
+{
+  "typicalTrimRatio": 0.85,
+  "preferredTargetWidth": 1080,
+  "preferredTargetHeight": 1920,
+  "preferredAspectLabel": "9:16",
+  "keptHooks": [],
+  "revertedEffectCategories": {
+    "KEYFRAME_MOTION": 7,
+    "CUT_MARKERS": 7
+  },
+  "revisionCount": 14,
+  "lastUpdatedIso": "2026-12-01T16:40:36.098034574Z"
+}
